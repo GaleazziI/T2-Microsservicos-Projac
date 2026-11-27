@@ -1,0 +1,15 @@
+# Build Maven
+target/
+*.class
+
+# Logs e ambiente local
+*.log
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Arquivos gerados pela extensão de upgrade Java do VS Code
+.github/modernize/
